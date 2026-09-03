@@ -1,55 +1,26 @@
-Hi, I'm Atiq Ur Rehman 👋
-Computer Science Student | Flutter & Full-Stack Developer | Exploring AI/ML
+<h1 align="center">Hi 👋, I'm Atiq Ur Rehman</h1>
+<h3 align="center">Hands-on experience in full-stack engineering, mobile development, and collaborative projects.</h3>
 
-I am a BS Computer Science student actively building applications and expanding my software engineering skills. My development journey started with Flutter and mobile app development, and I am currently diving deep into Next.js, full-stack architectures, and integrating AI into modern web applications.
+- I’m currently working on an AI-Powered CV Builder — building user authentication, protected routes, and LaTeX template integration using Next.js, Node.js, and React. [AI-Powered CV Builder](https://www.tailorcv.live/)
 
-I don't just learn technologies — I use them to build and contribute to real projects.
+- I’m looking to collaborate on: Open-source AI tools, Next.js web applications, and Flutter mobile projects. [Tabeeb-HealthCare-App](https://github.com/M-AtiqUrRehman/tabeeb-healthcare-app)
 
-🔭 What I'm Working On
-AI-Powered CV Builder (Repository) Currently contributing to an AI-powered CV Builder built with Next.js, React, Node.js, and LaTeX. My focus on this collaborative project includes:
+- Deepening my knowledge in Machine Learning algorithms, fine-tuning LLMs, and optimizing model performance in production via [Practical Machine Learning Projects](https://www.google.com/search?q=https://github.com/M-AtiqUrRehman/practical-ml-projects)
 
-Implementing user authentication and protected routes
-Building user models and API integration
-Improving CV data validation and LaTeX-based templates
-Collaborating via Git, managing branches, and resolving merge conflicts
-Development Journey & Focus: Mobile (Flutter) ➔ Web (React/Next.js) ➔ Backend (Node.js) ➔ AI-powered Applications
+- 👨‍💻 All of my projects are available at [https://github.com/M-AtiqUrRehman/personal-portfolio](https://github.com/M-AtiqUrRehman/personal-portfolio)
 
-🛠️ Technical Skills
-Mobile Development
-Flutter • Dart • Firebase
+- 📫 How to reach me **atiqurrehman0678@gmail.com**
 
-Frontend
-HTML • CSS • JavaScript • React • Next.js
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/atiq-ur-rehman-b80b44285/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/atiq-ur-rehman-b80b44285/" height="30" width="40" /></a>
+</p>
 
-Backend & Databases
-Node.js • Express.js • REST APIs • MongoDB • Mongoose • MySQL • Firebase Firestore
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
 
-AI / Machine Learning
-Python • Pandas • NumPy • Scikit-learn • Ollama • Hugging Face
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=m-atiqurrehman&show_icons=true&locale=en&layout=compact" alt="m-atiqurrehman" /></p>
 
-Tools & Languages
-Git • GitHub • n8n • LaTeX • VS Code | C++ • C#
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=m-atiqurrehman&show_icons=true&locale=en" alt="m-atiqurrehman" /></p>
 
-🚀 Featured Projects
-Tabeeb Healthcare App
-A Flutter-based healthcare application designed around doctor discovery, appointment booking, patient profiles, and doctor-patient communication.
-
-Tech Stack: Flutter, Dart, Firebase
-Role: Mobile UI & functionality development
-Campus Carpool Board
-A university-focused carpooling application designed to help students find and coordinate shared rides.
-
-Tech Stack: Flutter, Dart, Firebase Authentication, Firestore
-Key Features: University email authentication, in-app communication, image uploads, and responsive mobile UI.
-Practical Machine Learning Projects
-Exploration and implementation of machine learning algorithms for data analysis and predictive modeling.
-
-Tech Stack: Python, Pandas, NumPy, Scikit-learn
-Focus Areas: Fraud Detection, KNN algorithms, Decision Trees, and Data Preprocessing
-📈 GitHub Activity
-Atiq's GitHub stats
-📫 Let's Connect
-Email: 
-atiqurrehman0678@gmail.com
-LinkedIn: Atiq Ur Rehman
-Location: Pakistan
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=m-atiqurrehman&" alt="m-atiqurrehman" /></p>
